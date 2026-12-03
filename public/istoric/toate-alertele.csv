@@ -5045,3 +5045,58 @@ Transilvania, Moldova, Maramureș, Oltenia, Muntenia și Dobrogea continentală
 <p><span style=""color: #000000;""><span style=""font-size: small; font-family: verdana, geneva;"" lang=""IT"">&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;Vremea va fi deosebit de rece, geroasă &icirc;n timpul nopților și dimineților &icirc;n Maramureș, cea mai mare parte a Transilvaniei și Moldovei și local &icirc;n Oltenia, Muntenia și partea continentală a Dobrogei. Temperaturile minime se vor &icirc;ncadra &icirc;ntre -15 și -7 grade, mai scăzute &icirc;n depresiunile Carpaților Orientali și &icirc;n nordul Moldovei p&acirc;nă &icirc;n jurul a -18 grade.<br /></span><span style=""font-family: verdana, geneva; font-size: small;"">&nbsp; &nbsp; &nbsp;&Icirc;n sudul și estul țării, temperaturile se vor menține &icirc;n general negative și pe parcursul zilelor, iar valorile maxime se vor situa &icirc;ntre -5 și 1 grad.</span></span></p>
 <p align=""center""><span style=""font-size: small; font-family: verdana, geneva; color: #000000;""><strong><em><span lang=""RO"">&Icirc;n funcţie de evoluţia şi intensitatea fenomenelor meteorologice, Administraţia Naţională de Meteorologie va actualiza prezentul mesaj</span></em></strong><strong><em><span lang=""RO"">.</span></em></strong></span></p>",,,
 994aea399155a7dd,2026-12-02T07:36:56+00:00,2026-12-02T07:36:56+00:00,false,949ecffa075c,nowcasting,nowcasting,2026-12-02T08:10,,2026-12-02T08:10:00,2026-12-02T10:00:00,1.8,1,"{""1"": ""Ceață ce determină vizibilitate redusă, local sub 200 m și izolat sub 50 m ce va favoriza, în funcție de condițiile locale, formarea ghețușului sau chiciurei.""}","Județul Dolj: Calafat, Băilești, Poiana Mare, Moțăței, Ciupercenii Noi, Maglavit, Cetate, Galicea Mare, Desa, Bistreț, Bârca, Gighera, Rast, Afumați, Goicea, Giurgița, Urzicuța, Gângiova, Piscu Vechi, Ghidici, Negoi, Seaca de Câmp, Cioroiași, Siliștea Crucii, Măceșu de Sus, Catane, Galiciuica, Măceșu de Jos, Cârna;<br>",DJ,1,"{""DJ"": 1}","{""DJ"": {""county_code"": ""DJ"", ""county_name"": ""Dolj"", ""zone_name"": ""Dolj - localitati"", ""display_name"": ""Dolj - localitati"", ""localities"": [""Calafat"", ""Băilești"", ""Poiana Mare"", ""Moțăței"", ""Ciupercenii Noi"", ""Maglavit"", ""Cetate"", ""Galicea Mare"", ""Desa"", ""Bistreț"", ""Bârca"", ""Gighera"", ""Rast"", ""Afumați"", ""Goicea"", ""Giurgița"", ""Urzicuța"", ""Gângiova"", ""Piscu Vechi"", ""Ghidici"", ""Negoi"", ""Seaca de Câmp"", ""Cioroiași"", ""Siliștea Crucii"", ""Măceșu de Sus"", ""Catane"", ""Galiciuica"", ""Măceșu de Jos"", ""Cârna""], ""geometry_source"": ""coordGis"", ""match_confidence"": ""high""}}","Ceață ce determină vizibilitate redusă, local sub 200 m și izolat sub 50 m ce va favoriza, în funcție de condițiile locale, formarea ghețușului sau chiciurei.",,,,
+3eb8adefe3c2a5f6,2026-12-03T09:25:03+00:00,2026-12-03T09:25:03+00:00,false,0d8555f74b2a,general,general,2026-12-03T10:00,"03 decembrie, ora 10 – 07 decembrie, ora 10",2026-12-03T10:00:00,2026-12-07T10:00:00,96.0,1,"{""1"": ""precipitații mixte și polei""}",conform textului și hărții,BC;BT;IS;NT;SV;VS,6,"{""SV"": 1, ""BT"": 1, ""IS"": 1, ""NT"": 1, ""BC"": 1, ""VS"": 1}","{""SV"": {""county_code"": ""SV"", ""county_name"": ""Suceava"", ""zone_name"": ""Suceava"", ""display_name"": ""Suceava"", ""localities"": [], ""geometry_source"": ""coordGis"", ""match_confidence"": ""high""}, ""BT"": {""county_code"": ""BT"", ""county_name"": ""Botoșani"", ""zone_name"": ""Botoșani"", ""display_name"": ""Botoșani"", ""localities"": [], ""geometry_source"": ""coordGis"", ""match_confidence"": ""high""}, ""IS"": {""county_code"": ""IS"", ""county_name"": ""Iași"", ""zone_name"": ""Iași"", ""display_name"": ""Iași"", ""localities"": [], ""geometry_source"": ""coordGis"", ""match_confidence"": ""high""}, ""NT"": {""county_code"": ""NT"", ""county_name"": ""Neamț"", ""zone_name"": ""Neamț"", ""display_name"": ""Neamț"", ""localities"": [], ""geometry_source"": ""coordGis"", ""match_confidence"": ""high""}, ""BC"": {""county_code"": ""BC"", ""county_name"": ""Bacău"", ""zone_name"": ""Bacău"", ""display_name"": ""Bacău"", ""localities"": [], ""geometry_source"": ""coordGis"", ""match_confidence"": ""high""}, ""VS"": {""county_code"": ""VS"", ""county_name"": ""Vaslui"", ""zone_name"": ""Vaslui"", ""display_name"": ""Vaslui"", ""localities"": [], ""geometry_source"": ""coordGis"", ""match_confidence"": ""high""}}","INFORMARE METEOROLOGICĂ
+
+Interval de valabilitate: 03 decembrie, ora 10 – 07 decembrie, ora 10 
+    Fenomene vizate: precipitații mixte și depuneri de polei, intensificări ale vântului, vreme deosebit de rece 
+ Zone afectate: conform textului
+
+ 
+
+    
+ În 
+noaptea de joi spre vineri (3/4 decembrie) în Moldova, Maramureș, nord-vestul Transilvaniei, nordul Crișanei, Dobrogea și estul Munteniei vor fi precipitații slabe mixte ce vor favoriza depuneri de polei.
+
+     În regiunile estice vântul se va intensifica temporar începând din noaptea de joi spre vineri (3/4 decembrie), cu viteze în general de 45...55 km/h. 
+
+     În cea mai mare parte a țării vremea va fi deosebit de rece. Temperaturile maxime vor fi preponderent negative (-5...0 grade), joi și vineri (3 și 4 decembrie) în zonele joase de relief din vest, centru, din extremitatea de sud și pe arii restrânse în rest, iar la finalul săptămânii în mare parte din țară. Temperaturile minime se vor situa în general între -12 și -2 grade
+.
+
+ 
+
+ 
+
+ATENȚIONARE METEOROLOGICĂ
+
+COD GALBEN
+ Interval de valabilitate: 03 decembrie, ora 20 – 04 decembrie, ora 04
+ Fenomene vizate: precipitații mixte și polei 
+ Zone afectate: nordul și centrul Moldovei
+
+ 
+
+       
+Pe parcursul nopții de joi spre vineri în nordul și centrul Moldovei temporar vor fi precipitații slabe mixte și se va depune polei.
+
+ 
+
+ 
+
+În funcţie de evoluţia şi intensitatea fenomenelor meteorologice, Administraţia Naţională de Meteorologie va actualiza prezentul mesaj
+.","<p align=""center""><span style=""font-size: medium; font-family: verdana, geneva; color: #000000;""><strong><span lang=""RO"">INFORMARE METEOROLOGICĂ</span></strong></span></p>
+<p align=""center""><span style=""font-size: medium; font-family: verdana, geneva; color: #000000;""><strong><span lang=""RO"">Interval de valabilitate: 03 decembrie, ora 10 &ndash; 07 decembrie, ora 10 <br /> &nbsp;&nbsp; Fenomene vizate: precipitații mixte și depuneri de polei, intensificări ale v&acirc;ntului, vreme deosebit de rece <br /> Zone afectate: conform textului</span></strong></span></p>
+<p align=""center""><span style=""color: #000000;""><strong style=""font-size: medium;""><span lang=""RO"">&nbsp;</span></strong></span></p>
+<p><span style=""color: #000000;""><span lang=""RO"">&nbsp;&nbsp;&nbsp;&nbsp;<span style=""font-size: small;""> &Icirc;n </span></span><span style=""font-size: small;"" lang=""RO"">noaptea de joi spre vineri (3/4 decembrie) &icirc;n Moldova, Maramureș, nord-vestul Transilvaniei, nordul Crișanei, Dobrogea și estul Munteniei vor fi precipitații slabe mixte ce vor favoriza depuneri de polei.</span></span></p>
+<p><span style=""font-size: small; color: #000000;"" lang=""RO"">&nbsp;&nbsp;&nbsp;&nbsp; &Icirc;n regiunile estice v&acirc;ntul se va intensifica temporar &icirc;ncep&acirc;nd din noaptea de joi spre vineri (3/4 decembrie), cu viteze &icirc;n general de 45...55 km/h. </span></p>
+<p><span style=""font-size: small; color: #000000;""><span lang=""RO"">&nbsp;&nbsp;&nbsp;&nbsp; &Icirc;n cea mai mare parte a țării vremea va fi deosebit de rece. Temperaturile maxime vor fi preponderent negative (-5...0 grade), joi și vineri (3 și 4 decembrie) &icirc;n zonele joase de relief din vest, centru, din extremitatea de sud și pe arii restr&acirc;nse &icirc;n rest, iar la finalul săptăm&acirc;nii &icirc;n mare parte din țară. Temperaturile minime se vor situa &icirc;n general &icirc;ntre -12 și -2 grade</span><span lang=""RO"">.</span></span></p>
+<p><span style=""color: #000000;"">&nbsp;</span></p>
+<p><span style=""color: #000000;"">&nbsp;</span></p>
+<p align=""center""><span style=""font-family: verdana, geneva; font-size: medium; color: #000000;""><strong><span lang=""RO"">ATENȚIONARE METEOROLOGICĂ</span></strong></span></p>
+<p align=""center""><span style=""color: #000000;""><img src=""../wp-content/plugins/meteo/admin/images/galben.gif"" alt="""" align=""absmiddle"" /><span style=""font-family: verdana, geneva; font-size: medium;""><strong><span lang=""RO"">COD GALBEN<br /> Interval de valabilitate: 03 decembrie, ora 20 &ndash; 04 decembrie, ora 04<br /> Fenomene vizate: precipitații mixte și polei <br /> Zone afectate: nordul și centrul Moldovei</span></strong></span></span></p>
+<p align=""center""><span style=""font-family: verdana, geneva; color: #000000;""><strong><span lang=""RO"">&nbsp;</span></strong></span></p>
+<p><span style=""font-family: verdana, geneva; color: #000000;""><strong><span lang=""RO"">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></strong><span style=""font-size: small;"" lang=""RO"">Pe parcursul nopții de joi spre vineri &icirc;n nordul și centrul Moldovei temporar vor fi precipitații slabe mixte și se va depune polei.</span></span></p>
+<p>&nbsp;</p>
+<p align=""center"">&nbsp;</p>
+<p align=""center""><span style=""font-family: verdana, geneva; color: #000000; font-size: small;""><strong><em><span lang=""RO"">&Icirc;n funcţie de evoluţia şi intensitatea fenomenelor meteorologice, Administraţia Naţională de Meteorologie va actualiza prezentul mesaj</span></em></strong><strong><em><span lang=""RO"">.</span></em></strong></span></p>
+<p>&nbsp;</p>",,,
+ed7cc6a14da42aad,2026-12-03T09:25:03+00:00,2026-12-03T09:25:03+00:00,false,382010e729b3,nowcasting,nowcasting,2026-12-03T11:00,,2026-12-03T11:00:00,2026-12-03T12:00:00,1.0,1,"{""1"": ""Ceață ce determină vizibilitate redusă, local sub 200 m și izolat sub 50 m ce va favoriza, în funcție de condițiile locale, formarea ghețușului sau chiciurei.""}","Județul Gorj: Târgu Jiu, Rovinari, Turceni, Bâlteni, Bălești, Plopșoru, Drăguțești, Scoarța, Fărcășești, Negomir, Dănești, Borăscu, Urdari, Stănești, Brănești, Telești, Ionești, Bălănești;<br>",GJ,1,"{""GJ"": 1}","{""GJ"": {""county_code"": ""GJ"", ""county_name"": ""Gorj"", ""zone_name"": ""Gorj - localitati"", ""display_name"": ""Gorj - localitati"", ""localities"": [""Târgu Jiu"", ""Rovinari"", ""Turceni"", ""Bâlteni"", ""Bălești"", ""Plopșoru"", ""Drăguțești"", ""Scoarța"", ""Fărcășești"", ""Negomir"", ""Dănești"", ""Borăscu"", ""Urdari"", ""Stănești"", ""Brănești"", ""Telești"", ""Ionești"", ""Bălănești""], ""geometry_source"": ""coordGis"", ""match_confidence"": ""high""}}","Ceață ce determină vizibilitate redusă, local sub 200 m și izolat sub 50 m ce va favoriza, în funcție de condițiile locale, formarea ghețușului sau chiciurei.",,,,
